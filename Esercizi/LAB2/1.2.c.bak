@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void){
+	int a, b, MCD, c;
+	
+	printf("Inserisci il primo valore= ");
+	scanf("%d",&a);
+	printf("Inserisci il secondo valore= ");
+	scanf("%d",&b);
+	
+	c=a%b;
+	while(c!=0){
+		c=b%c;
+		b=c;
+	}
+	
+	printf("MCD: %d",b);
+	return 0
+}
